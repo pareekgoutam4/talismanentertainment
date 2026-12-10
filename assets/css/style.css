@@ -137,7 +137,7 @@ ul{padding:0;list-style:none}
 .royals__text{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:calc(48*var(--u)) calc(132*var(--u));text-align:center;font-family:var(--f-garet)}
 .royals blockquote{font-size:calc(37.1*var(--u));line-height:1.31;letter-spacing:.02em}
 .royals__who{margin-top:calc(48*var(--u));font-size:calc(32*var(--u));letter-spacing:.02em}
-.royals__img{background:url(../img/testimonial.jpg) center center/cover no-repeat}
+.royals__img{align-self:center;width:70%;margin-left:17%;aspect-ratio:746/732;background:url("../img/Talisman Awards Entertainment Pitch.png") center/contain no-repeat}
 
 /* ---------- TESTIMONIAL CARDS + EARNED (p17) ---------- */
 .quotes{background:var(--ink2)}
@@ -246,7 +246,7 @@ ul{padding:0;list-style:none}
 
   /* royals */
   .royals{grid-template-columns:1fr;min-height:0}
-  .royals__img{order:-1;height:clamp(320px,90vw,640px);background-position:center 40%}
+  .royals__img{order:-1;width:min(78%,640px);margin:clamp(24px,8vw,72px) auto 0}
   .royals__text{padding:clamp(44px,9vw,80px) clamp(24px,8vw,90px)}
   .royals blockquote{font-size:clamp(21px,5vw,34px)}
   .royals__who{margin-top:34px;font-size:clamp(16px,3.4vw,24px)}
